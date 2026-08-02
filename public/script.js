@@ -1,0 +1,1 @@
+console.log("Day 11 Blog loaded successfully!");
